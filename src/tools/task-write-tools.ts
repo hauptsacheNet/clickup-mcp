@@ -157,7 +157,7 @@ export function registerTaskToolsWrite(server: McpServer, userData: any) {
     (() => {
       const descriptionBase = [
         "Adds a comment to a specific task, or a threaded reply to an existing comment when `parent_comment_id` is set.",
-        "FILES BELONG IN THE COMMENT: whenever the comment mentions a file - a script, export, log, PDF or screenshot - embed that file in the comment text with `![name](/absolute/path/to/file)` (see IMAGES/FILES below). This tool uploads it and shows it as a file card right next to the text, in the same call. Do not upload it to the task separately and write 'see attachment' - a bare task attachment is not linked to the comment, so readers do not find it.",
+        "ATTACHING FILES: only attach a file when the user asks for it or the comment hands it over (\"attached\", \"see the script\"). Then embed it in this comment with `![name](/absolute/path/to/file)` (see IMAGES/FILES below) - a file uploaded to the task separately is not linked to the comment and readers do not find it. Merely naming a file, such as a source file that was changed, is no reason to upload it.",
         "LINKING BEST PRACTICES:",
         "- Always reference related tasks using ClickUp URLs (https://app.clickup.com/t/TASK_ID)",
         "- Task URLs become live task references (chip with task name and status), so write them bare - any custom link text on a task URL is replaced by the live task name",

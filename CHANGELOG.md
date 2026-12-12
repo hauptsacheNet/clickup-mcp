@@ -8,7 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Changed
-- **Clients are told to put files into the comment itself.** The `addComment` description now says up front that a file mentioned in a comment (script, export, log, PDF, screenshot) is embedded with `![name](/path)` in the comment text, and the server instructions name this as the way to attach files. Before, a client could upload the file to the task separately and write "see attachment", which leaves the comment without a file card.
+- **A file handed over in a comment is embedded in that comment.** The `addComment` description now says that a file the user wants attached, or that the comment refers to as attached, goes into the comment text as `![name](/path)`. Before, a client could upload the file to the task separately and write "see attachment", which leaves the comment without a file card. Merely naming a file (e.g. a changed source file) is explicitly no reason to upload it.
 
 ## [1.10.0] - 2026-11-02
 
