@@ -39,6 +39,7 @@ async function initializeServer() {
   const instructions = [
     `ClickUp is a Ticket system. It is used to track tasks, bugs, and other work items.`,
     `If you are asked for infos about projects or tasks, search for tasks or documents in ClickUp (this MCP) first.`,
+    `To attach a file or image to a comment or task description, embed it as \`![name](/absolute/path/to/file)\` in the markdown of addComment, editComment, createTask or updateTask - this MCP uploads local files itself, no separate upload step is needed.`,
     `The following spaces/projects are available:`,
     formattedSpaces
   ].join('\n');

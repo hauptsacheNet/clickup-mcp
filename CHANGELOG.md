@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Changed
+- **Clients are told to put files into the comment itself.** The `addComment` description now says up front that a file mentioned in a comment (script, export, log, PDF, screenshot) is embedded with `![name](/path)` in the comment text, and the server instructions name this as the way to attach files. Before, a client could upload the file to the task separately and write "see attachment", which leaves the comment without a file card.
+
 ## [1.10.0] - 2026-11-02
 
 ### Added
